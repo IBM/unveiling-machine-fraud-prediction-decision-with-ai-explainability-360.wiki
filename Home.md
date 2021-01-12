@@ -1,113 +1,90 @@
-> Use this file to gather the content required for the pattern overview. Copy this draft-patten-template.md file, replace with your own content for each of the sections below, and attach your file to the GitHub tracking issue for your pattern.
-
-> For full details on requirements for each section, see "Write a code pattern overview" on w3 Developer: [https://w3.ibm.com/developer/docs/content/write-overview/](https://w3.ibm.com/developer/docs/content/write-overview/)
+Welcome to the unveiling-machine-fraud-prediction-decision-with-ai-explainability-360 wiki!
 
 # Short title
 
-> Provide a suggested short title with a maximum of 10 words. The short title must start with a task- or goal-oriented verb; for example, "Build" "Create" "Detect" "Analyze" "Implement" "Write". You can include technologies (e.g. "blockchain"), but no product names.
-
-Build a chatbot
+Analyze the fraud-prediction Model.
 
 # Long title
 
-> Expand on the short title, focusing on open source or generic tools and programs. Include IBM product names only if that product is required in the pattern and cannot be substituted.
-
-Build an AI powered chatbot with Watson Assistant
+Analyze and Explain the fraud-prediction Model using AI 360 Explainability.
 
 # Author
 
 > Provide names and IBM email addresses.
 
-* Sharath Kumar RK <sharrkum@in.ibm.com>
-* Neha Setia <neha1221@in.ibm.com>
-* Manjula Hosurmath <mhosurma@in.ibm.com>
+* Neha. <neha1221@in.ibm.com>
+* Sharath Kumar R K<sharrkum@in.ibm.com>
+* Manjula Hosurmath<mhosurma@in.ibm.com>
 
 # URLs
 
 ### Github repo
 
-> "Get the code": Provide the link to GitHub repo for the code.
-
-* GitHub URL
-
-### Other URLs
-
-> "View the demo": Provide the link to YouTube video of a recorded demo of the pattern. This is STRONGLY recommended. If you have other videos of demos or running apps, describe them here and add the URL below.
-
-* Video URL
-* Demo URL
+* [GitHub URL](https://github.com/IBM/unveiling-machine-fraud-prediction-decision-with-ai-explainability-360/)
 
 # Summary
 
-> Expand on the long-title and provide context; This summary of the pattern will help the audience decide whether they should keep reading. The summary will be used to create the meta-description and excerpt, so be concise (2-3 sentences) and use keywords throughout.
-
-> *Write 2-3 short sentences.*
+Analyze and Explain the fraud-prediction Model using AI 360 Explainability Code Pattern highlights the use of the AI explainability 360 toolkits to demystify the decisions taken by the machine learning model to gain better insights and explainability which not only help the policy-makers, data scientists to develop trusted explainable AI applications but also the general public for transparency and allowing them to gain insight into the machine’s decision-making process. The understanding of behind the scenes is essential to fostering trust and confidence in AI systems. To demonstrate the use of the AI Explainability 360 Toolkit, we are using the existing Fraud Detection Code Pattern.
 
 # Technologies
 
-> Provide the broad categories of technology used or demonstrated in your pattern. IBM Developer uses a standard list of essential and trending technologies identified by OMs, editors, and stakeholders. The first technology that you list will be considered the primary technology.
-
-> To view all components see [https://developer.ibm.com/technologies/](https://developer.ibm.com/technologies/).
-
-* Technology1
-* Technology2
+* [Artificial Intelligence](https://developer.ibm.com/technologies/artificial-intelligence/)
+* [Deep Learning.](https://developer.ibm.com/technologies/deep-learning/)
+* [Data Science](https://developer.ibm.com/technologies/data-science/)
 
 # Description
 
-> Tell the story of your code pattern: describe the problem and who might encounter it; why is your pattern the right way to overcome the challenge? Highlight interesting code features and wherever possible, describe real-world situations where a developer will benefit from using the pattern. DO NOT include detailed technical steps, instructions, and commands; they will be provided in the readme file for your code.
+Imagine a scenario, you visit a bank for a loan of 1 million dollars. The Loan Officer is aided by an AI-powered system that predicts or recommends if you are eligible for a loan or not and how much. The AI system recommended that you are not eligible for a loan. Here are a couple of questions to think upon, 
 
-> *Write 3-4 paragraphs.*
+- Will you as a customer be satisfied with the service?
+- Won't you want a proper justification for the decision taken by AI?
+- Won't the loan officer double-check the decision taken by AI and for that he or she would want to know the underlying mechanism of the AI model?
+- Should the banks completely trust and rely on AI-powered systems?
+
+After pondering upon these questions, you will agree that It’s not enough to make predictions. Sometimes, you need to generate a deep understanding. Just because you model something doesn’t mean you really know how it works. 
+
+There are multiple reasons why we need to understand the underlying mechanism of the Machine learning Models -
+
+- Human Readability.
+- Bias Mitigation.
+- Justifiability.
+- Interpretability.
+- to fostering trust and confidence in AI systems.
 
 # Flow
 
-> Provide a draft architecture diagram followed by the flow steps; the architecture diagram needs to show a complete set of people, components, and technologies covered by your pattern; add numbers to the diagram that correspond with the written flow steps. The flow steps provide the  details of what happens at each stage, and the tasks performed by each component or technology; these are not steps to reproduce the code, but a description of the architecture of the code.
+![](https://github.com/IBM/unveiling-machine-fraud-prediction-decision-with-ai-explainability-360/blob/main/doc/source/images/AIX360_Arch.png)
 
-> Upload a draft architecture diagram to this issue. Remember to include numbers in the diagram to represent the flow steps that you provide below the diagram. A graphic designer will use your draft to create the production-ready image.
+1. Log in to Watson Studio powered by spark, initiate Cloud Object Storage, and create a project.
+2. Upload the .csv data file to Object Storage.
+3. Load the Data File in Watson Studio Notebook.
+4. Install AI Explainability 360 Toolkit and Adversarial Robustness Toolbox in the Watson Studio Notebook.
+5. Visualization for explainability and interpretability of the AI Model for the three different types of Users.
 
-1. Flow step 1
-2. Flow step 2
-3. Flow step 3
 
 # Instructions
-
-> Provide the high-level technical steps that a developer will complete in the pattern (the details for these steps will appear in the readme file). For example, if the developer needs to install and configure a program, step one might be "Download the code from GitHub" and step 2 might be "Configure the code on your local drive." You would provide the full technical details on how to configure the code in the readme file.
-
-> Find the detailed steps for this pattern in the [readme file](<URL for the README.md file in your GitHub repo>). The steps will show you how to:
-
-1. Step 1
-2. Step 2
-3. Step 3
-4. Step 4
+1. [Create an account with IBM Cloud](#1-create-an-account-with-ibm-cloud)
+2. [Create a new Watson Studio project](#2-create-a-new-watson-studio-project)
+3. [Add Data](#3-add-data)
+4. [Create the notebook](#4-create-the-notebook)
+5. [Insert the data as dataframe](#5-insert-the-data-as-dataframe)
+6. [Run the notebook](#6-run-the-notebook)
+7. [Analyze the results](#7-analyze-the-results)
 
 # Components and services
 
-> List all components and services that play a prominent role in your pattern. Components are IBM products, any open source project, or solutions that are NOT IBM Cloud Services. Services are services available in the IBM Cloud (public) Catalog.
+* [IBM Watson Studio](https://www.ibm.com/cloud/watson-studio): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
 
-> To view all components see [http://developer.ibm.com/components](http://developer.ibm.com/components).
+* [IBM AI Explainability 360 ](https://www.ibm.com/blogs/research/2019/08/ai-explainability-360/): The AI Explainability 360 toolkit is an open-source library that supports interpretability and explainability of datasets and machine learning models. The AI Explainability 360 Python package includes a comprehensive set of algorithms that cover different dimensions of explanations along with proxy explainability metrics.
 
-> To view services, see [https://console.bluemix.net/catalog/](https://console.bluemix.net/catalog/)
+* [IBM Adversarial Robustness ](https://github.com/Trusted-AI/adversarial-robustness-toolbox): Adversarial Robustness Toolbox (ART) is a Python library for Machine Learning Security. ART provides tools that enable developers and researchers to defend and evaluate Machine Learning models and applications against the adversarial threats of Evasion, Poisoning, Extraction, and Inference.
 
-* Component1
-* Component2
-* Service 1
-* Service 2
+* [IBM Cloud Object Storage](https://console.bluemix.net/catalog/services/cloud-object-storage): An IBM Cloud service that provides an unstructured cloud data store to build and deliver cost-effective apps and services with high reliability and fast speed to market. This code pattern uses Cloud Object Storage.
 
-# Runtimes
 
-> Indicate languages or environments your pattern code requires, if applicable. (java, javascript/node, .net, swift, go, php, python, ruby, etc.)
+> List any IBM Developer resources that are closely related to this pattern, such as other patterns, blog posts, tutorials, etc.
 
-* Runtime1
+* [Fraud Detection Code Pattern](https://developer.ibm.com/patterns/fraud-prediction-using-autoai/): This code pattern discusses building a system for creating predictions that can be used in different scenarios. It focuses on predicting fraudulent transactions, which can reduce monetary loss and risk mitigation. But, you can use the same approach for predicting customer churn, demand and supply forecast, and more.
 
-# Related IBM Developer content
 
-> List any IBM Developer resources that are closely related to this pattern, such as other patterns, blog posts, tutorials, etc..
 
-* [title](url): description
-* [title](url): description
-
-# Related links
-
-> Provide any non-IBM Developer resources that you need to link to that are NOT components or services
-
-* [title](url): description
-* [title](url): description
